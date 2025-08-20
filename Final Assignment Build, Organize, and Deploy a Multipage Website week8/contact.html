@@ -1,0 +1,77 @@
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Lindoh Craft Studios — Helping Brands Grow Through Design" />
+  <title>Contact • Lindoh Craft Studios</title>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar" role="navigation" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Lindoh Craft Studios home">
+        <span class="logo" aria-hidden="true"></span>
+        <span class="title">Lindoh Craft Studios</span>
+      </a>
+      <nav class="primary" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="actions">
+        <button id="theme-toggle" class="btn ghost small" aria-label="Toggle theme">Theme</button>
+        <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+
+<section class="grid-2">
+  <div class="card reveal">
+    <h1>Let's build something great</h1>
+    <p>Tell me about your project, timeline, and goals. I’ll get back within 1–2 business days.</p>
+    <ul>
+      <li>Email: <a href="mailto:hello@lindokuhle.ngc@gmail.com">Lindokuhle.ngc@gmail.com</a></li>
+      <li>Location: Durban, South Africa</li>
+    </ul>
+  </div>
+  <form id="contact-form" class="card reveal" novalidate>
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input class="input" id="name" name="name" placeholder="Your name" />
+      <div id="err-name" class="error" role="alert"></div>
+    </div>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input class="input" id="email" name="email" placeholder="you@example.com" />
+      <div id="err-email" class="error" role="alert"></div>
+    </div>
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea class="input" id="message" name="message" rows="6" placeholder="Project goals, timeline, budget..."></textarea>
+      <div id="err-message" class="error" role="alert"></div>
+    </div>
+    <input type="submit" value="Send" class="btn" />
+    <p id="form-status" class="success" aria-live="polite" style="min-height:1.2em;"></p>
+  </form>
+</section>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+        <span>© 2025 Lindoh Craft Studios. Built by Lindokuhle Ngcobo.</span>
+        <span class="tags"><span class="badge">HTML5</span><span class="badge">CSS3</span><span class="badge">JavaScript</span><span class="badge">Responsive</span></span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
